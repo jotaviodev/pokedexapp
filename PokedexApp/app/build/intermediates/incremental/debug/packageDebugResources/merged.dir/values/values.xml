@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="dark_gray">#3A3A3A</color>
+    <color name="favorite_yellow">#FFCB05</color>
+    <color name="off_white">#F5F5F5</color>
+    <color name="pokemon_blue">#3B4CCA</color>
+    <color name="pokemon_red">#E3350D</color>
+    <color name="pokemon_red_dark">#B22B0B</color>
+    <color name="pokemon_yellow">#FFCB05</color>
+    <color name="purple_500">#E3350D</color>
+    <color name="purple_700">#B22B0B</color>
+    <color name="teal_200">#FFCB05</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Pokedex Simples</string>
+    <style name="Theme.PokedexApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pokemon_red</item>
+        <item name="colorPrimaryDark">@color/pokemon_red_dark</item>
+        <item name="colorAccent">@color/pokemon_yellow</item>
+        <item name="android:windowBackground">@color/off_white</item>
+    </style>
+</resources>

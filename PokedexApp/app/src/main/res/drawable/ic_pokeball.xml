@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- metade de cima: vermelha -->
+    <path
+        android:fillColor="#E3350D"
+        android:pathData="M50,8 A42,42 0 0 1 92,50 L62,50 A12,12 0 0 0 50,38 Z" />
+    <path
+        android:fillColor="#E3350D"
+        android:pathData="M50,8 A42,42 0 0 0 8,50 L38,50 A12,12 0 0 1 50,38 Z" />
+
+    <!-- metade de baixo: branca -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,92 A42,42 0 0 0 92,50 L62,50 A12,12 0 0 1 50,62 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,92 A42,42 0 0 1 8,50 L38,50 A12,12 0 0 0 50,62 Z" />
+
+    <!-- contorno -->
+    <path
+        android:strokeColor="#222222"
+        android:strokeWidth="3"
+        android:pathData="M50,8 A42,42 0 1 1 49.99,8 Z" />
+
+    <!-- faixa central -->
+    <path
+        android:fillColor="#222222"
+        android:pathData="M8,46 L92,46 L92,54 L8,54 Z" />
+
+    <!-- botão central -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,36 A14,14 0 1 1 49.99,36 Z" />
+    <path
+        android:strokeColor="#222222"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M50,36 A14,14 0 1 1 49.99,36 Z" />
+    <path
+        android:fillColor="#222222"
+        android:pathData="M50,42 A8,8 0 1 1 49.99,42 Z" />
+</vector>

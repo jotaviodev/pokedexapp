@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.PokedexApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pokemon_red</item>
+        <item name="colorPrimaryDark">@color/pokemon_red_dark</item>
+        <item name="colorAccent">@color/pokemon_yellow</item>
+        <item name="android:windowBackground">@color/off_white</item>
+    </style>
+</resources>

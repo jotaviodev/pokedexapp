@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.pokedexapp-mergeDebugResources-33:/layout/activity_pokemon_detail.xml",
+        "source": "com.example.pokedexapp-main-36:/layout/activity_pokemon_detail.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-mergeDebugResources-33:/layout/activity_add_pokemon.xml",
+        "source": "com.example.pokedexapp-main-36:/layout/activity_add_pokemon.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-mergeDebugResources-33:/layout/item_pokemon.xml",
+        "source": "com.example.pokedexapp-main-36:/layout/item_pokemon.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-mergeDebugResources-33:/layout/activity_main.xml",
+        "source": "com.example.pokedexapp-main-36:/layout/activity_main.xml"
+    }
+]

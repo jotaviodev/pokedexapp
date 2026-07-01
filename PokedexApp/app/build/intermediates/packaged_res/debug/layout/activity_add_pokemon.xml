@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/off_white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Novo Pokémon"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/pokemon_red"
+            android:layout_marginBottom="16dp" />
+
+        <ImageView
+            android:id="@+id/imagePreview"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/bg_thumb_circle"
+            android:padding="10dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_pokeball"
+            android:contentDescription="Pré-visualização da imagem"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/editName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nome"
+            android:backgroundTint="@color/pokemon_red" />
+
+        <EditText
+            android:id="@+id/editType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tipo (ex: Elétrico, Fogo, Água)"
+            android:backgroundTint="@color/pokemon_red"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/editImageUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="URL da foto do Pokémon"
+            android:inputType="textUri"
+            android:backgroundTint="@color/pokemon_red"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/editDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descrição"
+            android:minLines="3"
+            android:gravity="top"
+            android:backgroundTint="@color/pokemon_red"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/buttonSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Salvar"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/pokemon_red"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+</ScrollView>

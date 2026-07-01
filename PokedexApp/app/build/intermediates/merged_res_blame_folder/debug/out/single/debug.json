@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/layout_item_pokemon.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/layout/item_pokemon.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/drawable_bg_thumb_circle.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/drawable/bg_thumb_circle.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/layout_activity_add_pokemon.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/layout/activity_add_pokemon.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/drawable_bg_card.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/layout_activity_main.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/drawable_ic_pokeball.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/drawable/ic_pokeball.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/layout_activity_pokemon_detail.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/layout/activity_pokemon_detail.xml"
+    },
+    {
+        "merged": "com.example.pokedexapp-merged_res-34:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.pokedexapp-main-36:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
